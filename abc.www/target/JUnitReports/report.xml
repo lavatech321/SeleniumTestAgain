@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="36.156" tests="2" skipped="0" failures="2" errors="0" timestamp="2025-08-07T03:59:22.675136350Z">
+<testcase classname="Login Functionaly of demo webshop" name="Add to cart books" time="18.409">
+<failure/>
+<system-out><![CDATA[
+Given User navigate to the login page.......................................passed
+When User enters correct email and password.................................passed
+And Clicks on login button..................................................passed
+Then User is redirect to home page..........................................undefined
+Given User navigates to books page..........................................skipped
+When User clicks on first books.............................................skipped
+And Books should be added to cart...........................................skipped
+Then User should log out....................................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Login Functionaly of demo webshop" name="Add to cart apparels" time="17.483">
+<failure/>
+<system-out><![CDATA[
+Given User navigate to the login page.......................................passed
+When User enters correct email and password.................................passed
+And Clicks on login button..................................................passed
+Then User is redirect to home page..........................................undefined
+Given User navigates to apparels page.......................................skipped
+When User clicks on forth apparel...........................................skipped
+And Apparel should be added to cart.........................................skipped
+Then User should log out....................................................skipped
+]]></system-out>
+</testcase>
+</testsuite>
